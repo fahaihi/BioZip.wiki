@@ -1,1 +1,1 @@
-wellcome
+Welcome to the BioZip Wiki site. If you have any questions, please submit an issue, and we will respond promptly.
