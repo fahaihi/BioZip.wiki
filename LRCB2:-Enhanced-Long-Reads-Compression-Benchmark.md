@@ -1,1 +1,1 @@
-# This Wiki site is an ofeercial website for enhanced genomics long reads compression bebchmark
+This Wiki site is an offical website for enhanced genomics long reads compression bebchmark
