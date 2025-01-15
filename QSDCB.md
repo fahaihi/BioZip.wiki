@@ -1,1 +1,0 @@
-# Wellcome to QSD Compression BenchMark
