@@ -1,13 +1,16 @@
 ## A publication list for some QSD compression publications, including lossless and lossy methods.
 
+### 0. Review and Benchmark
+- Liu Y, Tang T, Zhu Z, et al. Quality Scores Compression of Genomic Sequencing Data: a Comprehensive Review and Performance Evaluation[J]. IEEE Transactions on Computational Biology and Bioinformatics, 2025.
+
+
 ### 1. Lossless Methods (Ranked by Published Year)
 - Sun H, Zheng Y, Xie H, et al. PQSDC: a parallel lossless compressor for quality scores data via sequences partition and run-length prediction mapping[J]. Bioinformatics, 2024, 40(5): btae323.
 - Chen H, Chen J, Lu Z, et al. CMIC: an efficient quality score compressor with random access functionality[J]. BMC bioinformatics, 2022, 23(1): 294.
 - Cho M, No A. FCLQC: fast and concurrent lossless quality scores compressor[J]. BMC bioinformatics, 2021, 22: 1-14.
 - Fu J, Ke B, Dong S. LCQS: an efficient l ossless c ompression tool of q uality s cores with random access functionality[J]. BMC bioinformatics, 2020, 21: 1-12.
 - Paridaens T, Van Wallendael G, De Neve W, et al. AQUa: an adaptive framework for compression of sequencing quality scores with random access functionality[J]. Bioinformatics, 2018, 34(3): 425-433.
-
-
+- Fu J, Ma Y, Dong S. A lossless FASTQ Quality Scores file compression algorithm based on linear combination prediction[C]//2016 IEEE International Conference on Bioinformatics and Biomedicine (BIBM). IEEE, 2016: 1894-1896.
 
 ### 2. Lossy Methods
 
