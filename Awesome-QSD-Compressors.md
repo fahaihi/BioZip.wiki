@@ -12,7 +12,7 @@
 - Paridaens T, Van Wallendael G, De Neve W, et al. **_AQUa_**: an adaptive framework for compression of sequencing quality scores with random access functionality[J]. Bioinformatics, 2018, 34(3): 425-433.
 - Fu J, Ma Y, Dong S. A lossless FASTQ Quality Scores file compression algorithm based on linear combination prediction[C]//2016 IEEE International Conference on Bioinformatics and Biomedicine (BIBM). IEEE, 2016: 1894-1896.
 - Roguski Ł, Deorowicz S. **_DSRC2_**—Industry-oriented compression of FASTQ files[J]. Bioinformatics, 2014, 30(15): 2213-2215.
--[2011] Deorowicz S, Grabowski S. (**_DSRC_**) Compression of DNA sequence reads in FASTQ format[J]. Bioinformatics, 2011, 27(6): 860-862.
+- Deorowicz S, Grabowski S. (**_DSRC_**) Compression of DNA sequence reads in FASTQ format[J]. Bioinformatics, 2011, 27(6): 860-862.
 
 ### 2. Lossy Methods
 
