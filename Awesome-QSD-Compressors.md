@@ -18,6 +18,18 @@
 - [2011] Deorowicz S, Grabowski S. (**_DSRC_**) Compression of DNA sequence reads in FASTQ format[J]. Bioinformatics, 2011, 27(6): 860-862.
 
 ### 2. Lossy Methods
+- [2020] NO A, HERNAEZ M, OCHOA I. **_CROMqs_**: An infinitesimal successive refinementlossy compressor for the quality scores. [J]. Journal of Bioinformatics and ComputationalBiology, 2020, 18 (06): 2050031.
+- [2018] OGES J, FOTOUHI A, OSTERMANN J, et al. (**_Qscomp_**) A twolevel scheme for quality scorecompression. [J]. Journal of Computational Biology, 2018, 25 (10): 1141–1151.
+- [2017] FU J, DONG S. **_AllCQS_**: adaptive localitybased lossy compression of quality scores.[C] // 2017 IEEE International Conference on Bioinformatics and Biomedicine (BIBM).IEEE, 2017: 353–359.
+- [2016] GREENFIELD D L, STEGLE O, RRUSTEMI A. **~~GeneCodeq~~**: quality score compressionand improved genotyping using a Bayesian framework. [J]. Bioinformatics, 2016, 32(20): 3124–3132.
+- [2016] HERNAEZ M, OCHOA I, WEISSMAN T. (QVZ2) A clusterbased approach to compression ofquality scores. [C] // 2016 Data Compression Conference (DCC). IEEE. [S.l.]: [s.n.],2016: 261–270.
+- [2015] MALYSA G, HERNAEZ M, OCHOA I, et al. **_QVZ_**: lossy compression of quality values.[J]. Bioinformatics, 2015, 31 (19): 3122–3129.
+- [2015] YU Y W, YORUKOGLU D, PENG J, et al. (**_Quartz_**) Quality score compression improves genotyping accuracy. [J]. Nature biotechnology, 2015, 33 (3): 240–243.
+- [2014] JANIN L, ROSONE G, COX A J. (**_BEETL_**) Adaptive referencefree compression of sequence quality scores. [J]. Bioinformatics, 2014, 30 (1): 24–30.
+- [2014] CÁNOVAS R, MOFFAT A, TURPIN A. (**_P-B/Block_**) Lossy compression of quality scores in genomic data. [J]. Bioinformatics, 2014, 30 (15): 2130–2136.
+- [2014] YU Y W, YORUKOGLU D, BERGER B. (**_RQS_**) Traversing the kmer landscape of NGS read datasets for quality score sparsification. [C] // Research in Computational Molecular Biology: 18th Annual International Conference, RECOMB 2014, Pittsburgh, PA, USA, April 25, 2014, Proceedings 18. Springer, 2014: 385–399.
+- [2013] OCHOA I, ASNANI H, BHARADIA D, et al. **_QualComp_**: a new lossy compressor forquality scores based on rate distortion theory. [J]. BMC bioinformatics, 2013, 14 (1): 1–16.
 
 ### 3. Change Log
 - 2025.02.11.V1 building publications websites
+- 2025.02.19.V1 updating publications
