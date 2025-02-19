@@ -31,5 +31,5 @@
 - [2013] OCHOA I, ASNANI H, BHARADIA D, et al. **_QualComp_**: a new lossy compressor forquality scores based on rate distortion theory. [J]. BMC bioinformatics, 2013, 14 (1): 1–16.
 
 ### 3. Change Log
-- 2025.02.11.V1 building publications websites
+- 2025.02.11.V1 building QSD publications websites
 - 2025.02.19.V1 updating publications
