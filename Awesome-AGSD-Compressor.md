@@ -12,8 +12,12 @@
 
 ### 2 Learning-based Methods
 #### 2.1 Static Methods
-- [2018] WANG R, BAI Y, CHU Y.S, et al. **_DeepDNA_**: A hybrid convolutional and recurrentneural network for compressing human mitochondrial genomes. [C] // 2018 IEEE International Conference on Bioinformatics and Biomedicine (BIBM). IEEE,2018: 270–274.
+- [2024] SHEENA K, NAIR M S. **_GenCoder_**: A Novel Convolutional Neural Network based Autoencoder for Genomic Sequence Data Compression. [J]. IEEE/ACM Transactions onComputational Biology and Bioinformatics, 2024 (01): 1–12.
+- [2023] YANG H, GU F, YE J. (**_CompressBERT_**) Rethinking LearningBased Method for Lossless Genome Com
+pression. [C] // ICASSP 20232023 IEEE International Conference on Acoustics, Speech
+and Signal Processing (ICASSP). IEEE, 2023: 1–5.
 - [2020] CUI W, YU Z, LIU Z, et al. (**_DNA-BiLSTM_**) Compressing genomic sequences by using deep learning. [C]// International Conference on Artificial Neural Networks. Springer, 2020:92–104.
+- [2018] WANG R, BAI Y, CHU Y.S, et al. **_DeepDNA_**: A hybrid convolutional and recurrentneural network for compressing human mitochondrial genomes. [C] // 2018 IEEE International Conference on Bioinformatics and Biomedicine (BIBM). IEEE,2018: 270–274.
 
 #### 2.2 Adaptive Methods
 - [2025] AGDLC
