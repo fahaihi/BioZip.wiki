@@ -8,10 +8,15 @@
 #### 1.1 Reference-Based Methods
 
 #### 1.2 Reference-Free Methods
-
+- [2007] Cao M D, Dix T I, Allison L, et al. (**_XM_**) A simple statistical algorithm for biological sequence compression[C]//2007 Data Compression Conference (DCC'07). IEEE, 2007: 43-52.
+- [2002] Chen X, Li M, Ma B, et al. **_DNACompress_**: fast and effective DNA sequence compression[J]. Bioinformatics, 2002, 18(12): 1696-1698.
+- [2001] Chen X, Kwong S, Li M. (**_GenCompress_**) A compression algorithm for DNA sequences[J]. IEEE Engineering in Medicine and biology Magazine, 2001, 20(4): 61-66.
+- [1993] Grumbach S, Tahi F. (**_BioCompression_**) Compression of DNA sequences[C]//[Proceedings] DCC93: Data Compression Conference. IEEE, 1993: 340-350.
 
 ### 2 Learning-based Methods
 #### 2.1 Static Methods
+- [2024] SUN Z, WANG M, WANG S, et al. **_LECCodec_**: LearningBased Genome Data Compression. [J]. IEEE/ACM Transactions on Computational Biology and Bioinformatics,2024.
+- [2024] CUI Z, XU T, WANG J, et al. Geneformer: Learned gene compression using transformerbased context modeling. [C] // ICASSP 20242024 IEEE International Conference onAcoustics, Speech and Signal Processing (ICASSP). IEEE, 2024: 8035–8039.
 - [2024] SHEENA K, NAIR M S. **_GenCoder_**: A Novel Convolutional Neural Network based Autoencoder for Genomic Sequence Data Compression. [J]. IEEE/ACM Transactions onComputational Biology and Bioinformatics, 2024 (01): 1–12.
 - [2023] YANG H, GU F, YE J. (**_CompressBERT_**) Rethinking LearningBased Method for Lossless Genome Com
 pression. [C] // ICASSP 20232023 IEEE International Conference on Acoustics, Speech
