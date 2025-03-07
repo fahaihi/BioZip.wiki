@@ -32,3 +32,4 @@ Note: Some SOTA learning-based compressors for Multi-Source Data (MSD) as well a
 
 ### 3. Change Log
 - 2025.02.19.V1 building AGSD publications websites
+- 2025.03.07.V1 updating AGSD publications
