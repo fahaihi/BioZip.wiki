@@ -8,7 +8,7 @@
 #### 1.1 Reference-Based Methods
 - [2014] Ochoa I, Hernaez M, Weissman T. **_iDoComp_**: a compression scheme for assembled genomes[J]. Bioinformatics, 2014, 31(5): 626-633.
 - [2013] Pavlichin D S, Weissman T, Yona G. The human genome contracts again[J]. Bioinformatics, 2013, 29(17): 2199-2202.
-- [2009] Christley S, Lu Y, Li C, et al. (DNAZip) Human genomes as email attachments[J]. Bioinformatics, 2009, 25(2): 274-275.
+- [2009] Christley S, Lu Y, Li C, et al. (**_DNAZip_**) Human genomes as email attachments[J]. Bioinformatics, 2009, 25(2): 274-275.
 #### 1.2 Reference-Free Methods
 - [2024] Sousa M J P, Pinho A J, Pratas D. **_JARVIS3_**: an efficient encoder for genomic data[J]. Bioinformatics, 2024, 40(12): btae725.
 - [2023] Pratas D, Pinho A J. **_JARVIS2_**: a data compressor for large genome sequences[C]//2023 Data Compression Conference (DCC). IEEE, 2023: 288-297.
@@ -29,7 +29,7 @@
 ### 2 Learning-based Methods
 #### 2.1 Static Methods
 - [2024] SUN Z, WANG M, WANG S, et al. **_LECCodec_**: LearningBased Genome Data Compression. [J]. IEEE/ACM Transactions on Computational Biology and Bioinformatics,2024.
-- [2024] CUI Z, XU T, WANG J, et al. Geneformer: Learned gene compression using transformerbased context modeling. [C] // ICASSP 20242024 IEEE International Conference onAcoustics, Speech and Signal Processing (ICASSP). IEEE, 2024: 8035–8039.
+- [2024] CUI Z, XU T, WANG J, et al. **_Geneformer_**: Learned gene compression using transformerbased context modeling. [C] // ICASSP 20242024 IEEE International Conference onAcoustics, Speech and Signal Processing (ICASSP). IEEE, 2024: 8035–8039.
 - [2024] SHEENA K, NAIR M S. **_GenCoder_**: A Novel Convolutional Neural Network based Autoencoder for Genomic Sequence Data Compression. [J]. IEEE/ACM Transactions onComputational Biology and Bioinformatics, 2024 (01): 1–12.
 - [2023] YANG H, GU F, YE J. (**_CompressBERT_**) Rethinking LearningBased Method for Lossless Genome Com
 pression. [C] // ICASSP 20232023 IEEE International Conference on Acoustics, Speech
