@@ -1,1 +1,1 @@
-Welcome to the BioZip wiki!
+Welcome to the Mu wiki!
